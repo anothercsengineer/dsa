@@ -35,4 +35,4 @@
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | `1` | two sum | `01-arrays-hashing/001_two_sum.*` | hash map complement | o(n) | o(n) | solved |
 | `49` | group anagrams | `01-arrays-hashing/049_group_anagrams.*` | canonical key hash | o(n * k log k) | o(n * k) | solved |
-| `238` | product of array except self | `01-arrays-hashing/` | prefix × suffix | - | - | todo |
+| `238` | product of array except self | `01-arrays-hashing/238_product_of_array_except_self.*` | prefix × suffix | o(n) | o(1) extra | solved |
