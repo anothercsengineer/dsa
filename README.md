@@ -38,4 +38,4 @@
 | `238` | product of array except self | `01-arrays-hashing/238_product_of_array_except_self.*` | prefix × suffix | o(n) | o(1) extra | solved |
 | `217` | contains duplicate | `01-arrays-hashing/217_contains_duplicate.*` | hash set | o(n) | o(n) | solved |
 | `242` | valid anagram | `01-arrays-hashing/242_valid_anagram.*` | frequency count | o(n) | o(1) | solved |
-| `347` | top k frequent elements | `01-arrays-hashing/` | frequency buckets | - | - | todo |
+| `347` | top k frequent elements | `01-arrays-hashing/347_top_k_frequent_elements.*` | frequency buckets | o(n) | o(n) | solved |
