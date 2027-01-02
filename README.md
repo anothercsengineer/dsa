@@ -37,5 +37,5 @@
 | `49` | group anagrams | `01-arrays-hashing/049_group_anagrams.*` | canonical key hash | o(n * k log k) | o(n * k) | solved |
 | `238` | product of array except self | `01-arrays-hashing/238_product_of_array_except_self.*` | prefix × suffix | o(n) | o(1) extra | solved |
 | `217` | contains duplicate | `01-arrays-hashing/217_contains_duplicate.*` | hash set | o(n) | o(n) | solved |
-| `242` | valid anagram | `01-arrays-hashing/` | frequency count | - | - | todo |
+| `242` | valid anagram | `01-arrays-hashing/242_valid_anagram.*` | frequency count | o(n) | o(1) | solved |
 | `347` | top k frequent elements | `01-arrays-hashing/` | frequency buckets | - | - | todo |
